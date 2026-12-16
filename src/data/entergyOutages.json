@@ -1,7 +1,7 @@
 {
   "description": "Entergy electricity outage events affecting Orleans Parish, detected from automated monitoring of Entergy's DataCapable outage reporting system. Data source: github.com/patricktrainer/entergy-outages (Apache 2.0 license).",
-  "lastUpdated": "2026-12-15",
-  "lastProcessedCommit": "4eb5f79a62a10f9a1e11f87021b305501d767092",
+  "lastUpdated": "2026-12-16",
+  "lastProcessedCommit": "dc161522fe5898eea8efb111e10eaa32b2588703",
   "thresholds": {
     "minCustomers": 250,
     "minDurationMinutes": 60
@@ -17,6 +17,8 @@
     }
   },
   "orleansParishZipCodes": [
+    "70112",
+    "70113",
     "70114",
     "70115",
     "70116",
@@ -25,7 +27,6 @@
     "70119",
     "70122",
     "70124",
-    "70125",
     "70126",
     "70127",
     "70128",
